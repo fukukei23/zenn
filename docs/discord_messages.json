@@ -31,5 +31,16 @@
   "attempts": 0,
   "last_notify_date": "2026-11-28",
   "created_at": "2026-11-28T08:05:37.764385+00:00"
+ },
+ "110": {
+  "message_id": "1576503921134936065",
+  "channel_id": "1480559453538484375",
+  "slug": "claude-code-80e8db15",
+  "title": "Claude Codeで学ぶクリーンルーム実装：バイナリ解析から公式ドキュメント整備まで",
+  "content_hash": "f8daafaa3884efb7543b4112a96942c946a4ac1fa779a2ac2e02985a03c23a9a",
+  "status": "pending",
+  "attempts": 0,
+  "last_notify_date": "2026-11-29",
+  "created_at": "2026-11-29T07:43:45.058760+00:00"
  }
 }
