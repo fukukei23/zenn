@@ -641,6 +641,12 @@
       "title": "Claude Codeで学ぶクリーンルーム実装：バイナリ解析から公式ドキュメント整備まで",
       "slug": "claude-code-80e8db15",
       "source_repo": "claude-code-guide"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Claude Code自動実行を安定させる題庫設計：偏り防止からSTOP復旧まで",
+      "slug": "claude-code-stop-06c98714",
+      "source_repo": "NexusCore"
     }
   ]
 }
