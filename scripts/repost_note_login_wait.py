@@ -10,7 +10,7 @@ import time
 
 from playwright.sync_api import sync_playwright
 
-PROFILE = "/home/yn4416/.cache/ms-playwright-note-f9ec"
+PROFILE = "/home/yn4416/.local/share/ms-playwright-note-f9ec"
 TIMEOUT = int(sys.argv[1]) if len(sys.argv) > 1 else 1200
 
 

@@ -23,7 +23,7 @@ import time
 
 from playwright.sync_api import sync_playwright
 
-PROFILE = "/home/yn4416/.cache/ms-playwright-note-f9ec"
+PROFILE = "/home/yn4416/.local/share/ms-playwright-note-f9ec"
 NOTE_ID_RE = re.compile(r"^n[0-9a-f]+$")
 
 

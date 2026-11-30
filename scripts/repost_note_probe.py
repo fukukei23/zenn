@@ -4,7 +4,7 @@ import json
 
 from playwright.sync_api import sync_playwright
 
-PROFILE = "/home/yn4416/.cache/ms-playwright-note-f9ec"
+PROFILE = "/home/yn4416/.local/share/ms-playwright-note-f9ec"
 SHOT = "/tmp/note-editor-probe.png"
 
 with sync_playwright() as p:

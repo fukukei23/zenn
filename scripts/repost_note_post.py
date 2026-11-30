@@ -15,7 +15,7 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-PROFILE = "/home/yn4416/.cache/ms-playwright-note-f9ec"
+PROFILE = "/home/yn4416/.local/share/ms-playwright-note-f9ec"
 GO_FILE = Path(os.environ.get("NOTE_GO_FILE", "/tmp/note-publish-go"))
 SHOT_DIR = Path("/tmp")
 

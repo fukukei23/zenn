@@ -11,7 +11,7 @@ import sys
 from playwright.sync_api import sync_playwright
 from playwright_stealth import Stealth
 
-PROFILE = "/home/yn4416/.cache/ms-playwright-zenn-metrics"
+PROFILE = "/home/yn4416/.local/share/ms-playwright-zenn-metrics"
 TIMEOUT = int(sys.argv[1]) if len(sys.argv) > 1 else 900
 
 

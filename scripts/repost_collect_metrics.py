@@ -15,8 +15,8 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-NOTE_PROFILE = "/home/yn4416/.cache/ms-playwright-note-f9ec"
-ZENN_PROFILE = "/home/yn4416/.cache/ms-playwright-zenn-metrics"
+NOTE_PROFILE = "/home/yn4416/.local/share/ms-playwright-note-f9ec"
+ZENN_PROFILE = "/home/yn4416/.local/share/ms-playwright-zenn-metrics"
 OUT = Path.home() / "projects" / "zenn" / "repost-metrics" / "metrics.jsonl"
 JST = timezone(timedelta(hours=9))
 
