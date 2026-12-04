@@ -647,6 +647,12 @@
       "title": "Claude Code自動実行を安定させる題庫設計：偏り防止からSTOP復旧まで",
       "slug": "claude-code-stop-06c98714",
       "source_repo": "NexusCore"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Claude Code公式490ページの管理術：重複検出・検索索引・Skill目次を自動化",
+      "slug": "claude-code-490-skill-f7b8aeba",
+      "source_repo": "claude-code-guide"
     }
   ]
 }
