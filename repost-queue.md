@@ -61,18 +61,18 @@
 - [x] claude-code-openclaw-dual-wielding Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/268483aea15655819236 private=False — Claude Code + OpenClaw 二刀流：コーディングと24時間執事の両立
 - [x] wsl2-tmux-claude-code-always-on Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/cb1659b4416fecea9ad2 private=False — WSL2 + tmuxでClaude Code CLIを常時稼働させる環境構築
 - [x] artex-ai-pentest-defense-idor-case-study Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/67f449e5bfecf49cb0c4 private=False note=https://note.com/fukukei23/n/ncfe792ff30cf — AIペネトレーション事件の教訓を自分のアプリで試したら、IDORの穴が見つかった話
-- [n] python-mixin-pattern-large-codebase-split — Mixinで4,000行Pythonクラスを整理した
-- [n] mcp-15-servers-cleanup-criteria — 15個MCPサーバーを運用して分かった不要なものと必要なもの
-- [ ] ai-autonomous-development-authority-levels — 自律開発の3段階権限設計（AIにどこまで任せるか）
-- [ ] rss-discord-webhook-pokeka-lottery-monitor — 【初心者向け】RSS × Discord Webhookで自動監視ツール設計：pokeka-lottery-monitor実例
-- [ ] refactor-199-lines-to-57-steps — 【リファクタリング入門】199行の関数を57行にした具体的手順
-- [ ] civilservant-20repos-survival — 非IT公務員が1年で20リポジトリ作った生存戦略 — プロンプトエンジニアリングで開発者になる
-- [ ] vibe-coding-civilservant-projects — コードを書かずに20個のプロジェクトを作った話（Vibe Coding 1年の記録）
-- [ ] it-ssot-portfolio-interview-prep — 【IT転職面接】SSOTで管理する数値を面接資料に自動反映：portfolio数値マスター×interview
-- [ ] ai-code-review-hallucination-verification — AIコードレビュープロンプトの幻覚を検証した話（v2→v3の改善）
-- [ ] ai-coding-governance-collapse — 「AIにコードを書かせ続けた結果起こった悲劇」〜ガバナンス崩壊＆立て直し記録〜
-- [ ] openclaw-59-specialist-agents — OpenClawの59体専門エージェントを動かす方法
-- [ ] openclaw-glm5-cost-optimization-24h — OpenClaw × GLM-5で月額コストを抑えた24時間AIアシスタント運用
-- [ ] python-bare-except — 【Python】bare except全廃で安全なエラー処理を実装する具体的手順
-- [ ] gitignore-include-pitfall — 【GitHub】.gitignoreの厄介な罠：親ディレクトリ指定が子ディレクトリを巻き込む「包含漏れ」の実例
-- [ ] fail-closed-design — 【初心者向け】fail-closed設計で学ぶ 安全性の低いコードが如何に危険か
+- [x] python-mixin-pattern-large-codebase-split Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/db2ab1a0d83124fa75f5 private=False — Mixinで4,000行Pythonクラスを整理した
+- [x] mcp-15-servers-cleanup-criteria Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/b5e11792e2bd0ef6256e private=False — 15個MCPサーバーを運用して分かった不要なものと必要なもの
+- [x] ai-autonomous-development-authority-levels Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/4e40182419fb7ed64766 private=False note=https://note.com/fukukei23/n/nf5cd2fdd2cc7 — 自律開発の3段階権限設計（AIにどこまで任せるか）
+- [x] rss-discord-webhook-pokeka-lottery-monitor Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/a5848a56f93f15d1afe6 private=False — 【初心者向け】RSS × Discord Webhookで自動監視ツール設計：pokeka-lottery-monitor実例
+- [x] refactor-199-lines-to-57-steps Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/3f8c04a8d0ca9626f826 private=False — 【リファクタリング入門】199行の関数を57行にした具体的手順
+- [x] civilservant-20repos-survival Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/f34d55dcd7d3c695d37e private=False note=https://note.com/fukukei23/n/n44c53911c0f5 — 非IT公務員が1年で20リポジトリ作った生存戦略 — プロンプトエンジニアリングで開発者になる
+- [x] vibe-coding-civilservant-projects Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/a8b17f30a510a7c7165c private=False — コードを書かずに20個のプロジェクトを作った話（Vibe Coding 1年の記録）
+- [x] it-ssot-portfolio-interview-prep Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/7d7fc76c963756f4966a private=False — 【IT転職面接】SSOTで管理する数値を面接資料に自動反映：portfolio数値マスター×interview
+- [x] ai-code-review-hallucination-verification Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/fb850cb25c1078736114 private=False note=https://note.com/fukukei23/n/n6da2645163a7 — AIコードレビュープロンプトの幻覚を検証した話（v2→v3の改善）
+- [x] ai-coding-governance-collapse Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/9b1a11ee77a3b9da3b17 private=False — 「AIにコードを書かせ続けた結果起こった悲劇」〜ガバナンス崩壊＆立て直し記録〜
+- [n] openclaw-59-specialist-agents — OpenClawの59体専門エージェントを動かす方法
+- [n] openclaw-glm5-cost-optimization-24h — OpenClaw × GLM-5で月額コストを抑えた24時間AIアシスタント運用
+- [n] python-bare-except — 【Python】bare except全廃で安全なエラー処理を実装する具体的手順
+- [x] gitignore-include-pitfall Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/d6b46a085cf5bdfde761 private=False note=https://note.com/fukukei23/n/naf9840b61a54 — 【GitHub】.gitignoreの厄介な罠：親ディレクトリ指定が子ディレクトリを巻き込む「包含漏れ」の実例
+- [x] fail-closed-design Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/b979b7c85674ab5649ac private=False note=https://note.com/fukukei23/n/n6a811306c613 — 【初心者向け】fail-closed設計で学ぶ 安全性の低いコードが如何に危険か
