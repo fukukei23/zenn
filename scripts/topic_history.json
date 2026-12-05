@@ -653,6 +653,12 @@
       "title": "Claude Code公式490ページの管理術：重複検出・検索索引・Skill目次を自動化",
       "slug": "claude-code-490-skill-f7b8aeba",
       "source_repo": "claude-code-guide"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Claude Codeを「並走契約」で安定化する：画面統合からタブ事故までの実録",
+      "slug": "claude-code-6dfa6bb3",
+      "source_repo": "cc-stories-guide"
     }
   ]
 }
