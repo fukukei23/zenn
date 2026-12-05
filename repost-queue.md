@@ -71,7 +71,7 @@
 - [x] it-ssot-portfolio-interview-prep Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/7d7fc76c963756f4966a private=False — 【IT転職面接】SSOTで管理する数値を面接資料に自動反映：portfolio数値マスター×interview
 - [x] ai-code-review-hallucination-verification Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/fb850cb25c1078736114 private=False note=https://note.com/fukukei23/n/n6da2645163a7 — AIコードレビュープロンプトの幻覚を検証した話（v2→v3の改善）
 - [x] ai-coding-governance-collapse Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/9b1a11ee77a3b9da3b17 private=False — 「AIにコードを書かせ続けた結果起こった悲劇」〜ガバナンス崩壊＆立て直し記録〜
-- [n] openclaw-59-specialist-agents — OpenClawの59体専門エージェントを動かす方法
+- [x] openclaw-59-specialist-agents Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/3c5515ca91355a2a2f07 private=False — OpenClawの59体専門エージェントを動かす方法
 - [n] openclaw-glm5-cost-optimization-24h — OpenClaw × GLM-5で月額コストを抑えた24時間AIアシスタント運用
 - [n] python-bare-except — 【Python】bare except全廃で安全なエラー処理を実装する具体的手順
 - [x] gitignore-include-pitfall Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/d6b46a085cf5bdfde761 private=False note=https://note.com/fukukei23/n/naf9840b61a54 — 【GitHub】.gitignoreの厄介な罠：親ディレクトリ指定が子ディレクトリを巻き込む「包含漏れ」の実例
