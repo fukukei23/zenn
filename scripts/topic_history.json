@@ -659,6 +659,12 @@
       "title": "Claude Codeを「並走契約」で安定化する：画面統合からタブ事故までの実録",
       "slug": "claude-code-6dfa6bb3",
       "source_repo": "cc-stories-guide"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "AI4機の大騒ぎは依頼文1行が起点だった：要件をJSON Schemaで固定する実践",
+      "slug": "ai4-1-json-schema-d299a3bb",
+      "source_repo": "cc-stories-guide"
     }
   ]
 }
