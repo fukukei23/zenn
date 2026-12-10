@@ -665,6 +665,12 @@
       "title": "AI4機の大騒ぎは依頼文1行が起点だった：要件をJSON Schemaで固定する実践",
       "slug": "ai4-1-json-schema-d299a3bb",
       "source_repo": "cc-stories-guide"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "AIエージェントを止めない3状態ヘルス設計：再起動・proxy 500・LLM枠枯渇を横断する",
+      "slug": "ai-3-proxy-500-llm-559ae605",
+      "source_repo": "claude-code-guide"
     }
   ]
 }
