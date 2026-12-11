@@ -86,16 +86,5 @@
   "attempts": 0,
   "last_notify_date": "2026-12-08",
   "created_at": "2026-12-08T11:04:28.630803+00:00"
- },
- "120": {
-  "message_id": "1580594873629802517",
-  "channel_id": "1480559453538484375",
-  "slug": "ai-3-proxy-500-llm-559ae605",
-  "title": "AIエージェントを止めない3状態ヘルス設計：再起動・proxy 500・LLM枠枯渇を横断する",
-  "content_hash": "468bac6401f6583354eee38569c85fd5da5112cba204e9a9917c5ef6a8c5d03f",
-  "status": "pending",
-  "attempts": 0,
-  "last_notify_date": "2026-12-10",
-  "created_at": "2026-12-10T14:39:45.005623+00:00"
  }
 }
