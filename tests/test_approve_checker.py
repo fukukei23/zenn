@@ -71,6 +71,7 @@ class TestRecoverRejected:
         entry = entries["107"]
         assert ac.handle_entry(entry, issue_num=107, pat="p", webhook_url="") == "recover"
         assert transferred == [107]  # 復旧時に即転送（MLR指摘採用・転送なしpopの欠陥修正）
+        assert entry["status"] == "forwarded"  # 転送済みとして保持（2026-12-11事故対策）
 
     def test_rejected_without_thumb_up_stays(self, monkeypatch, entries):
         monkeypatch.setenv("DISCORD_BOT_TOKEN", "test-token")
@@ -114,6 +115,7 @@ class TestHandleEntryBranches:
         entry = entries["106"]
         assert ac.handle_entry(entry, issue_num=106, pat="p", webhook_url="") == "forwarded"
         assert calls == [106]  # PAT転送が1回・issue番号一致
+        assert entry["status"] == "forwarded"  # popせず転送済みで保持（reapproverが参照するため）
 
     def test_forwarded_reapproval_increments_attempts(self, monkeypatch, entries):
         self._base_mocks(monkeypatch)
@@ -280,6 +282,42 @@ class TestMainEmpty:
         monkeypatch.setenv("GITHUB_PAT", "p")
         monkeypatch.setattr(ac, "load_entries", lambda path=None: {})
         assert ac.main() == 0
+
+
+class TestMainForwardedEntries:
+    """2026-12-11 run 48680505651事故の回帰防止: 転送済みエントリは保持し再転送しない。"""
+
+    def _setup(self, monkeypatch, entries, handle):
+        for var in ("DISCORD_BOT_TOKEN", "DISCORD_APPROVER_USER_ID", "GITHUB_PAT"):
+            monkeypatch.setenv(var, "x")
+        monkeypatch.setattr(ac, "load_entries", lambda *a: entries)
+        saved = {}
+        monkeypatch.setattr(ac, "save_entries", lambda path, e: saved.update(e=dict(e)))
+        monkeypatch.setattr(ac, "git_commit_push", lambda msg: None)
+        monkeypatch.setattr(ac, "handle_entry", handle)
+        monkeypatch.setattr(ac, "cleanup_expired", lambda e: e)
+        return saved
+
+    def test_forwarded_entry_is_kept(self, monkeypatch, entries):
+        def handle(entry, issue_num, pat, webhook_url):
+            if issue_num == 106:
+                entry["status"] = "forwarded"
+                return "forwarded"
+            return "pending"
+        saved = self._setup(monkeypatch, entries, handle)
+        assert ac.main() == 0
+        assert saved["e"]["106"]["status"] == "forwarded"
+
+    def test_forwarded_entry_is_skipped(self, monkeypatch, entries):
+        entries["106"]["status"] = "forwarded"
+        called = []
+
+        def handle(entry, issue_num, pat, webhook_url):
+            called.append(issue_num)
+            return "pending"
+        self._setup(monkeypatch, entries, handle)
+        assert ac.main() == 0
+        assert 106 not in called  # 転送済みは判定対象外（二重/approve防止）
 
 
 class TestGitPushFailLoud:
