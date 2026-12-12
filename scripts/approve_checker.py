@@ -4,7 +4,8 @@
 設計: docs/superpowers/specs/2026-11-26_zenn-discord-approval-design.md
 - 判定対象: 未処理jsonエントリのみ
 - 承認者ID照合（bot初期👍は構造的に除外）・絵文字正規化・hash照合
-- 👍 → PATでissueに/approve転送（本文にDiscord由来記録）→ jsonエントリ削除
+- 👍 → PATでissueに/approve転送（本文にDiscord由来記録）→ jsonエントリはstatus=forwardedで保持
+  （publish.ymlの再承認ステップが同エントリを更新するため・2026-12-11 run 48680505651事故）
 - 👎 → issue却下Close → jsonエントリ削除
 - rejected状態+再👍 → issue再オープン+転送（誤却下自動復旧）
 - ループ上限3回（再承認要求発行時のみインクリメント）・超過時手動確認降格
@@ -185,7 +186,7 @@ def handle_entry(entry: dict, issue_num: int, pat: str, webhook_url: str) -> str
         if decision == "approve":
             reopen_issue(pat, issue_num)
             post_approve_transfer(pat, issue_num, entry["message_id"], now_iso)
-            entry["status"] = "pending"
+            entry["status"] = "forwarded"
             return "recover"
         return "pending"
 
@@ -230,6 +231,10 @@ def handle_entry(entry: dict, issue_num: int, pat: str, webhook_url: str) -> str
                     webhook_url, f"issue#{issue_num}: 再承認{LOOP_LIMIT}回超過 → 手動確認へ降格")
                 return "loop_exceeded"
         post_approve_transfer(pat, issue_num, entry["message_id"], now_iso)
+        # 転送済みエントリは削除せず保持する（2026-12-11 run 48680505651事故）:
+        # popするとpublish.ymlのreapprover（gate=fixed時）がエントリを見つけられず
+        # 「再承認上限超過」と誤通知し、旧checkoutから更新するとjsonがrebase競合する。
+        entry["status"] = "forwarded"
         return "forwarded"
 
     # 7. reject → issue却下Close（エントリはrejected保持・30日以内の再👍で復旧可能・MLR指摘採用）
@@ -293,6 +298,8 @@ def main() -> int:
     for key in list(entries.keys()):
         issue_num = int(key)
         entry = entries[key]
+        if entry.get("status") == "forwarded":
+            continue  # 転送済み・公開処理待ち（再承認時はreapproverがstatusを戻す）
         slug = entry.get("slug", "")
         article_path = os.path.join(REPO_ROOT, "articles", f"{slug}.md")
         if entry.get("slug") and not os.path.exists(article_path):
@@ -304,8 +311,8 @@ def main() -> int:
             discord_api.send_error_notification(webhook_url, f"issue#{issue_num}: {exc}")
             result = "error"
         actions[key] = result
-        if result in ("forwarded", "recover", "deleted"):
-            entries.pop(key)  # 転送成功・復旧・削除でエントリ除去（rejectはrejected保持・MLR指摘採用）
+        if result == "deleted":
+            entries.pop(key)  # メッセージ削除のみ除去（forwarded/recoverはstatus=forwardedで保持・30日で自動清掃）
 
     entries = cleanup_expired(entries)
 
