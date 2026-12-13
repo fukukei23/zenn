@@ -86,5 +86,16 @@
   "attempts": 0,
   "last_notify_date": "2026-12-08",
   "created_at": "2026-12-08T11:04:28.630803+00:00"
+ },
+ "124": {
+  "message_id": "1581666650707591200",
+  "channel_id": "1480559453538484375",
+  "slug": "openclaw-git-override-fallback-191bd68a",
+  "title": "OpenClaw運用をGitで再現可能にする：override・fallback・秘匿情報除去",
+  "content_hash": "30505fb0e9cf39eea72d20579fdc346c992aae505ee3e1f41972de73f42f1732",
+  "status": "pending",
+  "attempts": 0,
+  "last_notify_date": "2026-12-13",
+  "created_at": "2026-12-13T13:38:35.802948+00:00"
  }
 }
