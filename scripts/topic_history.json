@@ -671,6 +671,12 @@
       "title": "AIエージェントを止めない3状態ヘルス設計：再起動・proxy 500・LLM枠枯渇を横断する",
       "slug": "ai-3-proxy-500-llm-559ae605",
       "source_repo": "claude-code-guide"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "OpenClaw運用をGitで再現可能にする：override・fallback・秘匿情報除去",
+      "slug": "openclaw-git-override-fallback-191bd68a",
+      "source_repo": "openclaw-stack"
     }
   ]
 }
