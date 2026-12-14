@@ -139,7 +139,11 @@ def collect(cdp_url: str) -> list[dict]:
             btn = page.locator('button:has-text("もっと読み込む")')
             if btn.count() == 0:
                 break
-            btn.first.click()
+            try:
+                # 展開完了後もボタンがdisabledのまま残ることがある（2026-12-15実測）
+                btn.first.click(timeout=3000)
+            except Exception:
+                break
             page.wait_for_timeout(2000)
         rows = zenn_collect(page)
         browser.close()
