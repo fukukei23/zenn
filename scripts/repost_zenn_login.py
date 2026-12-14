@@ -29,15 +29,24 @@ def is_logged_in(page) -> bool:
 def main() -> int:
     # Cloudflare ボット検知対策: playwright-stealth（自作PyPI版・pw-stealth-enhanced記事）を適用
     with Stealth().use_sync(sync_playwright()) as p:
+        # channel="chrome": Chromium for Testing特有シグナルでCloudflare Turnstileが
+        # ループ固着するため（2026-12-14実測・Google OAuthも差し戻し）実Chromeへ切替
+        # 3点セット: ignore_default_args(--enable-automation除外)=navigator.webdriver消し・
+        # --test-type=「controlled by automated test software」infobar消し・
+        # AutomationControlled隠し=webdriver検知消し（14:54実測でバナー残存・失敗の対策）
         ctx = p.chromium.launch_persistent_context(
-            PROFILE, headless=False, viewport={"width": 1280, "height": 900}
+            PROFILE, headless=False, channel="chrome",
+            viewport={"width": 1280, "height": 900},
+            ignore_default_args=["--enable-automation"],
+            args=["--disable-blink-features=AutomationControlled", "--test-type"],
         )
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
         if is_logged_in(page):
             print("すでにログイン済みです")
             ctx.close()
             return 0
-        page.goto("https://zenn.dev/signin", wait_until="domcontentloaded")
+        # /enterが正規ログインURL（/signinは404・2026-12-14実測）
+        page.goto("https://zenn.dev/enter", wait_until="domcontentloaded")
         print("ブラウザで zenn.dev にログインしてください（このウィンドウで操作）")
         for _ in range(TIMEOUT // 5):
             page.wait_for_timeout(5000)
