@@ -677,6 +677,12 @@
       "title": "OpenClaw運用をGitで再現可能にする：override・fallback・秘匿情報除去",
       "slug": "openclaw-git-override-fallback-191bd68a",
       "source_repo": "openclaw-stack"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Claude Codeに9項目の法務ゲートを追加した話：公開前チェックをJSON Schema化",
+      "slug": "claude-code-9-json-schema-0122d6da",
+      "source_repo": "claude-code-guide"
     }
   ]
 }
