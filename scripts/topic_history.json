@@ -683,6 +683,12 @@
       "title": "Claude Codeに9項目の法務ゲートを追加した話：公開前チェックをJSON Schema化",
       "slug": "claude-code-9-json-schema-0122d6da",
       "source_repo": "claude-code-guide"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Claude Code新機能を比較して選ぶ：MCP tunnels・managed agents・SSH",
+      "slug": "claude-code-mcp-tunnels-managed-agents-ss-e6d73fa1",
+      "source_repo": "claude-code-guide"
     }
   ]
 }
