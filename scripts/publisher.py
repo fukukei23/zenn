@@ -71,6 +71,8 @@ def git_commit_push(slug):
     subprocess.run(
         ["git", "commit", "-m", f"publish: {slug}"], check=True
     )
+    # checkout後にmasterが進んでいる場合（approve-checkの状態json push等）に備えて取り込む
+    subprocess.run(["git", "pull", "--rebase"], check=True)
     subprocess.run(["git", "push"], check=True)
     print(f"Pushed: articles/{slug}.md (published: true)")
 

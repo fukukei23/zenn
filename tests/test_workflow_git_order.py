@@ -39,3 +39,22 @@ class TestGitCommandOrder:
         run = _load_run_text(
             "publish.yml", "publish", "Push approval state json (reapproval)")
         assert run.index("git add docs/discord_messages.json") < run.index("git pull --rebase")
+
+
+class TestPublishGateRobustness:
+    """2026-12-11 run 48680505651事故の回帰防止。"""
+
+    def test_ja_gate_uses_pipefail(self):
+        """ja_quality_fix.pyの例外がteeで隠れないこと。"""
+        run = _load_run_text(
+            "publish.yml", "publish", "Japanese quality gate (fix + approval loop)")
+        assert run.index("set -o pipefail") < run.index("python scripts/ja_quality_fix.py")
+
+    def test_sync_before_reapprover(self):
+        """reapproverの前に最新masterを取り込むこと（checkoutはイベント時点のコミット固定）。"""
+        wf = yaml.safe_load(open(os.path.join(WF_DIR, "publish.yml")))
+        names = [s.get("name") for s in wf["jobs"]["publish"]["steps"]]
+        sync = names.index("Sync latest master (before reapproval)")
+        assert sync < names.index("Re-send approval message (gate=fixed)")
+        run = _load_run_text("publish.yml", "publish", "Sync latest master (before reapproval)")
+        assert "git pull --rebase" in run
