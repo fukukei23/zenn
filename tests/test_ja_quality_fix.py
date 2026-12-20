@@ -80,3 +80,19 @@ class TestGateDecision:
         assert "このフィルタで楽になります" in comment  # 修正後が報告に含まれる
         assert "/approve" in comment  # 再承認依頼
         assert commits == ["dummy-slug"]  # 修正をコミット済み
+
+
+class TestCommitAndPushOrder:
+    """2026-12-11 run 48680505651事故（identity欠如でcommit exit 128）の回帰防止。"""
+
+    def test_identity_then_commit_then_rebase_then_push(self, monkeypatch):
+        import subprocess
+        cmds = []
+        monkeypatch.setattr(subprocess, "run",
+                            lambda args, **kw: cmds.append(args[:3]))
+        mod.commit_and_push("slug-x")
+        flat = [" ".join(c) for c in cmds]
+        idx = lambda prefix: next(i for i, c in enumerate(flat) if c.startswith(prefix))
+        assert idx("git config user.name") < idx("git commit")
+        assert idx("git config user.email") < idx("git commit")
+        assert idx("git commit") < idx("git pull --rebase") < idx("git push")

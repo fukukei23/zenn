@@ -85,12 +85,22 @@ def post_issue_comment(token: str, repo: str, issue: int, body: str) -> None:
 
 
 def commit_and_push(slug: str) -> None:
+    """修正記事をcommit+push（identity設定→add/commit→pull --rebase→push・fail-loud）。
+
+    2026-12-11実測事故（run 48680505651）: runnerにgit identityが無くcommitがexit 128、
+    capture_outputでstderrも隠れていた。checkout時点より後にmasterが進む（approve-checkの
+    状態json push）ため、push前にpull --rebaseで取り込む。
+    """
     import subprocess
 
+    subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+    subprocess.run(["git", "config", "user.email",
+                    "github-actions[bot]@users.noreply.github.com"], check=True)
     subprocess.run(["git", "add", f"articles/{slug}.md"], check=True)
     subprocess.run(["git", "commit", "-m", f"fix: 日本語品質ゲート自動修正（{slug}）"],
-                   check=True, capture_output=True)
-    subprocess.run(["git", "push"], check=True, capture_output=True)
+                   check=True)
+    subprocess.run(["git", "pull", "--rebase"], check=True)
+    subprocess.run(["git", "push"], check=True)
 
 
 def run_gate(slug: str, client, articles_dir: str | None = None) -> tuple[str, str]:

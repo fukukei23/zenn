@@ -36,9 +36,20 @@ jobs:
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
+          # pipefail: ja_quality_fix.pyの例外がteeで隠れてgate=fixedへ落ちるのを防ぐ（2026-12-11事故）
+          set -o pipefail
           python scripts/ja_quality_fix.py | tee /tmp/ja_gate.log
           GATE=$(grep -o 'gate=[a-z]*' /tmp/ja_gate.log | tail -1 | cut -d= -f2)
           echo "gate=${GATE:-fixed}" >> "$GITHUB_OUTPUT"
+
+      - name: Sync latest master (before reapproval)
+        # checkoutはイベント時点のコミット固定。approve-checkが直後に状態jsonをpushするため、
+        # reapproverが最新jsonを読み書きするよう取り込む（2026-12-11 run 48680505651のrebase競合対策）
+        if: steps.ja_gate.outputs.gate == 'fixed'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git pull --rebase
 
       - name: Re-send approval message (gate=fixed)
         if: steps.ja_gate.outputs.gate == 'fixed'
