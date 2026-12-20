@@ -75,16 +75,5 @@
   "attempts": 0,
   "last_notify_date": "2026-12-08",
   "created_at": "2026-12-08T11:04:28.630803+00:00"
- },
- "131": {
-  "message_id": "1584077795867500616",
-  "channel_id": "1480559453538484375",
-  "slug": "ai-3-ce0e56d4",
-  "title": "【AI開発】ポートフォリオのハルシネーションを検出する話：3リポを実測値で同期",
-  "content_hash": "b535b4eaee4ea7b31feaf7a8d4721e44eb117acdcb4111a4b4f92562e0c6898c",
-  "status": "pending",
-  "attempts": 0,
-  "last_notify_date": "2026-12-20",
-  "created_at": "2026-12-20T05:19:37.607361+00:00"
  }
 }
