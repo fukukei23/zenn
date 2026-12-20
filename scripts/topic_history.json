@@ -689,6 +689,12 @@
       "title": "Claude Code新機能を比較して選ぶ：MCP tunnels・managed agents・SSH",
       "slug": "claude-code-mcp-tunnels-managed-agents-ss-e6d73fa1",
       "source_repo": "claude-code-guide"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "【AI開発】ポートフォリオのハルシネーションを検出する話：3リポを実測値で同期",
+      "slug": "ai-3-ce0e56d4",
+      "source_repo": "fukukei23.github.io"
     }
   ]
 }
