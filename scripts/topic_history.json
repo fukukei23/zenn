@@ -695,6 +695,12 @@
       "title": "【AI開発】ポートフォリオのハルシネーションを検出する話：3リポを実測値で同期",
       "slug": "ai-3-ce0e56d4",
       "source_repo": "fukukei23.github.io"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Rattle形式検証を5章から17章へ：goalとproof obligationの読み方",
+      "slug": "rattle-5-17-goal-proof-obligation-1ec5246a",
+      "source_repo": "rattle-guide"
     }
   ]
 }
