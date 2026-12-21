@@ -75,5 +75,16 @@
   "attempts": 0,
   "last_notify_date": "2026-12-08",
   "created_at": "2026-12-08T11:04:28.630803+00:00"
+ },
+ "132": {
+  "message_id": "1584449571851862081",
+  "channel_id": "1480559453538484375",
+  "slug": "rattle-5-17-goal-proof-obligation-1ec5246a",
+  "title": "Rattle形式検証を5章から17章へ：goalとproof obligationの読み方",
+  "content_hash": "176eeb39e9e8883cb0871baba7e394a69c8544e9f999f937307819c73c353cfe",
+  "status": "pending",
+  "attempts": 0,
+  "last_notify_date": "2026-12-21",
+  "created_at": "2026-12-21T05:56:55.930537+00:00"
  }
 }
