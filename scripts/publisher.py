@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Publish approved article: change published flag and push."""
 
-import json
 import os
 import re
 import subprocess
@@ -71,7 +70,12 @@ def git_commit_push(slug):
     subprocess.run(
         ["git", "commit", "-m", f"publish: {slug}"], check=True
     )
-    subprocess.run(["git", "push"], check=True)
+    # リモートが先行しているとpush拒否になる（毎日のdraft commit等と競合・
+    # 2026-12-12以降publish.yml全failの原因）ためrebaseして再push
+    push = subprocess.run(["git", "push"])
+    if push.returncode != 0:
+        subprocess.run(["git", "pull", "--rebase", "origin", "master"], check=True)
+        subprocess.run(["git", "push"], check=True)
     print(f"Pushed: articles/{slug}.md (published: true)")
 
 
