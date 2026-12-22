@@ -9,7 +9,7 @@
 
 | 公開順 | ファイル名 | タイトル | 状態 |
 |--------|-----------|---------|------|
-| 1 | `civilservant-20repos-survival.md` | コード読めない公務員が1年で20リポジトリ作った生存戦略 | 🆕 draft |
+| 1 | `civilservant-20repos-survival.md` | 公務員がAI駆動開発で1年・20リポジトリを作った生存戦略 | 🆕 draft |
 | 2 | `flask-resale-management-solo.md` | Flask物販管理システムを1人で作った話 | 🆕 draft |
 | 3 | `context-engineering-47kb-tool.md` | Context Engineering入門: 47KBのツールでLLM入力を最適化 | 🆕 draft |
 | 4 | `llm-15b-tokens-monthly-operations.md` | 月間15億トークンをGLM APIで捌くLLMルーティング実運用3ヶ月目 | 🆕 draft |
@@ -86,9 +86,18 @@
 
 ## 公開ルール
 
-- 1日1〜2本ずつ、S→A→B→Cの順で公開
+- 1日1本ずつ、S→A→B→Cの順で公開（Phase 2新規は既存70本とミックス）
 - 公開時は `published: false` → `published: true` に変更してpush
 - Zenn連携復旧後（info@zenn.dev返信待ち）に開始
+
+## Phase 2 新規候補（2026-06-21追加・既存70本と非重複）
+
+> 直近の活動（音楽AI・ガイド生成・LLM環境2層化）に基づく新規10本。詳細は候補リストの「Phase 2 候補」セクション参照。
+
+| 順位 | ファイル名 | タイトル | 状態 |
+|---|---|---|---|
+| 3 | `youtube-gemini-reverse-engineering-song-prompt.md` | Claude CodeはYouTubeを見られない — Gemini APIで楽曲をリバースエンジニアリングした話 | 🆕 draft |
+| — | （残り9本は候補リスト参照・作成待ち） | AI音楽独学記録 / Demucs定量分析 / MiniMax動画 等 | 📋 企画 |
 
 ## 関連
 
