@@ -1,5 +1,5 @@
 ---
-title: Claude Codeのコンテキスト浪費を防ぐ全記録：使用量注入・警告・節約術
+title: "Claude Codeのコンテキスト浪費を防ぐ全記録：使用量注入・警告・節約術"
 emoji: 📊
 type: tech
 topics:
