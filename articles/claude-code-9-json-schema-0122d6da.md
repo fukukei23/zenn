@@ -3,7 +3,7 @@ title: "Claude Codeに9項目の法務ゲートを追加した話：公開前チ
 emoji: "⚖️"
 type: "tech"
 topics: ["claude-code", "python", "json-schema", "legal-tech", "IT転職"]
-published: false
+published: true
 ---
 
 ## はじめに
