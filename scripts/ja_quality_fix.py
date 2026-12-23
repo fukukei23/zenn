@@ -87,10 +87,18 @@ def post_issue_comment(token: str, repo: str, issue: int, body: str) -> None:
 def commit_and_push(slug: str) -> None:
     import subprocess
 
+    # runnerにgit identityが無くcommitがexit 128で落ちるため設定（publisher.py同型）
+    subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+    subprocess.run(
+        ["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"],
+        check=True)
     subprocess.run(["git", "add", f"articles/{slug}.md"], check=True)
     subprocess.run(["git", "commit", "-m", f"fix: 日本語品質ゲート自動修正（{slug}）"],
                    check=True, capture_output=True)
-    subprocess.run(["git", "push"], check=True, capture_output=True)
+    # push競合対策（publisher.py同型・リモート先行時はrebaseして再push）
+    if subprocess.run(["git", "push"], capture_output=True).returncode != 0:
+        subprocess.run(["git", "pull", "--rebase", "origin", "master"], check=True)
+        subprocess.run(["git", "push"], check=True, capture_output=True)
 
 
 def run_gate(slug: str, client, articles_dir: str | None = None) -> tuple[str, str]:
