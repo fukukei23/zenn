@@ -6,6 +6,7 @@
 spec: docs/superpowers/specs/2026-12-15-zenn-metrics-cdp-collect-design.md
 """
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -18,6 +19,18 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from repost_collect_metrics import append_rows, zenn_collect  # noqa: E402
 
 CDP_PORT = 9444
+POWERSHELL_CANDIDATES = [
+    "powershell.exe",
+    "/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+]
+
+
+def powershell() -> str:
+    """powershell.exeを解決する（cron環境はPATHに/mnt/cが無いためフルパスフォールバック）。"""
+    for cand in POWERSHELL_CANDIDATES:
+        if shutil.which(cand):
+            return cand
+    return POWERSHELL_CANDIDATES[-1]
 CHROME_PROFILE = r"C:\Users\yn441\AppData\Local\zenn-metrics-profile"
 PID_FILE = Path.home() / ".cache" / "repost-metrics" / "zenn-chrome.pid"
 LAUNCH_WAIT_SEC = 20
@@ -82,7 +95,7 @@ def launch_chrome() -> int | None:
     )
     try:
         out = subprocess.run(
-            ["powershell.exe", "-NoProfile", "-Command", cmd],
+            [powershell(), "-NoProfile", "-Command", cmd],
             capture_output=True, text=True, timeout=30, check=True,
         ).stdout.strip()
         pid = int(out.splitlines()[-1])
@@ -97,20 +110,20 @@ def launch_chrome() -> int | None:
 def kill_chrome(pid: int) -> bool:
     """記録PIDのみ終了し消滅を確認する（残存時はtaskkillフォールバック）。"""
     subprocess.run(
-        ["powershell.exe", "-NoProfile", "-Command",
+        [powershell(), "-NoProfile", "-Command",
          f"Stop-Process -Id {pid} -Force -ErrorAction SilentlyContinue"],
         capture_output=True, timeout=30,
     )
     time.sleep(2)
     check = subprocess.run(
-        ["powershell.exe", "-NoProfile", "-Command",
+        [powershell(), "-NoProfile", "-Command",
          f"if (Get-Process -Id {pid} -ErrorAction SilentlyContinue) {{ 'REMAINS' }} else {{ 'TERMINATED' }}"],
         capture_output=True, text=True, timeout=30,
     ).stdout.strip()
     if check == "TERMINATED":
         return True
     subprocess.run(
-        ["powershell.exe", "-NoProfile", "-Command", f"taskkill /PID {pid} /F"],
+        [powershell(), "-NoProfile", "-Command", f"taskkill /PID {pid} /F"],
         capture_output=True, timeout=30,
     )
     return False
