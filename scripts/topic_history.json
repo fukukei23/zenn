@@ -701,6 +701,12 @@
       "title": "Rattle形式検証を5章から17章へ：goalとproof obligationの読み方",
       "slug": "rattle-5-17-goal-proof-obligation-1ec5246a",
       "source_repo": "rattle-guide"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Android自動追跡を信頼性設計する話：状態機械・閾値校正・回帰テスト",
+      "slug": "android-53dc371a",
+      "source_repo": "nemly-app"
     }
   ]
 }
