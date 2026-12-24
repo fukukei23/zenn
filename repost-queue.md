@@ -76,5 +76,6 @@
 - [x] python-bare-except Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/c54c735e7a6005f083ab private=False — 【Python】bare except全廃で安全なエラー処理を実装する具体的手順
 - [x] gitignore-include-pitfall Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/d6b46a085cf5bdfde761 private=False note=https://note.com/fukukei23/n/naf9840b61a54 — 【GitHub】.gitignoreの厄介な罠：親ディレクトリ指定が子ディレクトリを巻き込む「包含漏れ」の実例
 - [x] fail-closed-design Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/b979b7c85674ab5649ac private=False note=https://note.com/fukukei23/n/n6a811306c613 — 【初心者向け】fail-closed設計で学ぶ 安全性の低いコードが如何に危険か
-- [ ] claude-code-ed485044 — Claude Codeのコンテキスト浪費を防ぐ全記録：使用量注入・警告・節約術
-- [ ] python-open-redirect-cwe-601-fastapi-eb918c9a — 【Python】Open Redirect対策入門：CWE-601をFastAPIで実装する具体例
+- [x] claude-code-ed485044 Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/95832866e4401e6d4da9 private=False note=https://note.com/fukukei23/n/n03172322e624 — Claude Codeのコンテキスト浪費を防ぐ全記録：使用量注入・警告・節約術
+- [x] python-open-redirect-cwe-601-fastapi-eb918c9a Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/183d39727a8eb025f358 private=False note=https://note.com/fukukei23/n/naba0e882dc3d — 【Python】Open Redirect対策入門：CWE-601をFastAPIで実装する具体例
+- [ ] claude-code-9-json-schema-0122d6da — Claude Codeに9項目の法務ゲートを追加した話：公開前チェックをJSON Schema化
