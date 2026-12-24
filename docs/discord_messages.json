@@ -97,5 +97,16 @@
   "attempts": 0,
   "last_notify_date": "2026-12-23",
   "created_at": "2026-12-23T06:18:03.346451+00:00"
+ },
+ "135": {
+  "message_id": "1585544198369714260",
+  "channel_id": "1480559453538484375",
+  "slug": "app-16007492",
+  "title": "评分规则只有一个：把App里的睡眠评分逆导入正典的跨仓库实践",
+  "content_hash": "ed200a03fa5653fdfba442108e2098b5107eea9c8ebe1072409e9675f9a77a42",
+  "status": "pending",
+  "attempts": 0,
+  "last_notify_date": "2026-12-24",
+  "created_at": "2026-12-24T06:26:35.246141+00:00"
  }
 }
