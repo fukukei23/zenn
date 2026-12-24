@@ -2,7 +2,7 @@
 title: "Anthropicの形式検証言語RattleをAIと実ビルドして、睡眠スコア計算を数学的に証明した話"
 emoji: "🛡️"
 type: "tech"
-topics: ["rattle", "形式検証", "claudecode", "ai駆動開発", "依存型"]
+topics: ["rattle", "formalverification", "claudecode", "aidevelopment", "dependtypes"]
 published: true
 ---
 
