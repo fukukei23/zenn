@@ -2,7 +2,7 @@
 title: "Claude Code新機能を比較して選ぶ：MCP tunnels・managed agents・SSH"
 emoji: "🔌"
 type: "tech"
-topics: ["Claude Code", "MCP", "SSH", "運用"]
+topics: ["claude-code", "mcp", "ssh", "operations"]
 published: true
 ---
 
