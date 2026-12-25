@@ -78,4 +78,7 @@
 - [x] fail-closed-design Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/b979b7c85674ab5649ac private=False note=https://note.com/fukukei23/n/n6a811306c613 — 【初心者向け】fail-closed設計で学ぶ 安全性の低いコードが如何に危険か
 - [x] claude-code-ed485044 Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/95832866e4401e6d4da9 private=False note=https://note.com/fukukei23/n/n03172322e624 — Claude Codeのコンテキスト浪費を防ぐ全記録：使用量注入・警告・節約術
 - [x] python-open-redirect-cwe-601-fastapi-eb918c9a Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/183d39727a8eb025f358 private=False note=https://note.com/fukukei23/n/naba0e882dc3d — 【Python】Open Redirect対策入門：CWE-601をFastAPIで実装する具体例
-- [ ] claude-code-9-json-schema-0122d6da — Claude Codeに9項目の法務ゲートを追加した話：公開前チェックをJSON Schema化
+- [x] claude-code-9-json-schema-0122d6da Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/c8d54252c844a848d58e private=False note=https://note.com/fukukei23/n/na1d252c72da7 — Claude Codeに9項目の法務ゲートを追加した話：公開前チェックをJSON Schema化
+- [ ] claude-code-6dfa6bb3 — Claude Codeを「並走契約」で安定化する：画面統合からタブ事故までの実録
+- [ ] claude-code-mcp-tunnels-managed-agents-ss-e6d73fa1 — Claude Code新機能を比較して選ぶ：MCP tunnels・managed agents・SSH
+- [ ] rattle-sleepscore-proof-cross-verify — Anthropicの形式検証言語RattleをAIと実ビルドして、睡眠スコア計算を数学的に証明した話

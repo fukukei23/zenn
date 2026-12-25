@@ -1,5 +1,5 @@
 ---
-title: Claude Codeを「並走契約」で安定化する：画面統合からタブ事故までの実録
+title: "Claude Codeを「並走契約」で安定化する：画面統合からタブ事故までの実録"
 emoji: 🤝
 type: tech
 topics:
