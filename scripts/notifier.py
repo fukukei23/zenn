@@ -29,7 +29,7 @@ def send_discord(webhook_url, meta):
     slug = meta["slug"]
     title = meta["title"]
     repo = meta.get("repo", "")
-    preview_url = f"https://github.com/{REPO_FULL}/blob/main/articles/{slug}.md"
+    preview_url = f"https://github.com/{REPO_FULL}/blob/master/articles/{slug}.md"
 
     message = {
         "content": f"""**新着記事ドラフトが出来ました**
@@ -54,7 +54,7 @@ def create_issue(token, meta):
     title = meta["title"]
     summary = meta.get("summary", "")
     repo = meta.get("repo", "")
-    preview_url = f"https://github.com/{REPO_FULL}/blob/main/articles/{slug}.md"
+    preview_url = f"https://github.com/{REPO_FULL}/blob/master/articles/{slug}.md"
 
     issue_body = f"""## 記事ドラフト: {title}
 
