@@ -719,6 +719,12 @@
       "title": "Androidの記録データを取りこぼさない：復元・取込・残留回収のパイプライン",
       "slug": "android-dbddc434",
       "source_repo": "nemly-app"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Android記録の由来を消さない：origin追加とchecksum契約の非破壊DB移行",
+      "slug": "android-origin-checksum-db-e320ee04",
+      "source_repo": "nemly-app"
     }
   ]
 }
