@@ -119,5 +119,16 @@
   "attempts": 0,
   "last_notify_date": "2026-12-25",
   "created_at": "2026-12-25T06:29:05.785325+00:00"
+ },
+ "137": {
+  "message_id": "1586266190420906134",
+  "channel_id": "1480559453538484375",
+  "slug": "android-origin-checksum-db-e320ee04",
+  "title": "Android記録の由来を消さない：origin追加とchecksum契約の非破壊DB移行",
+  "content_hash": "2b2e8806b72bfcab5854ace02c8bd507120eb34009ed1dd0fd2a781e6c96a1ae",
+  "status": "pending",
+  "attempts": 0,
+  "last_notify_date": "2026-12-26",
+  "created_at": "2026-12-26T06:15:31.588586+00:00"
  }
 }
