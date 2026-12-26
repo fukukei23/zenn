@@ -713,12 +713,6 @@
       "title": "评分规则只有一个：把App里的睡眠评分逆导入正典的跨仓库实践",
       "slug": "app-16007492",
       "source_repo": "sleep-algorithm"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Androidの記録データを取りこぼさない：復元・取込・残留回収のパイプライン",
-      "slug": "android-dbddc434",
-      "source_repo": "nemly-app"
     }
   ]
 }
