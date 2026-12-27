@@ -7,7 +7,7 @@ topics:
   - ssot
   - yaml
   - 業務改善
-published: false
+published: true
 ---
 
 ## はじめに
