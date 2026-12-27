@@ -130,5 +130,16 @@
   "attempts": 0,
   "last_notify_date": "2026-12-26",
   "created_at": "2026-12-26T06:15:31.588586+00:00"
+ },
+ "138": {
+  "message_id": "1586625432399257753",
+  "channel_id": "1480559453538484375",
+  "slug": "android-180-12-7721fe5e",
+  "title": "Android計測の「待ち」を設計する：180秒・12時間・再実行境界を実運用から学ぶ",
+  "content_hash": "2af9677c2fba00488c1ce3b454386f06510c628e8f5fff0a0a2f212fce6fb87e",
+  "status": "pending",
+  "attempts": 0,
+  "last_notify_date": "2026-12-27",
+  "created_at": "2026-12-27T06:03:01.655246+00:00"
  }
 }
