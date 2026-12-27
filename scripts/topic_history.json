@@ -725,6 +725,12 @@
       "title": "Android記録の由来を消さない：origin追加とchecksum契約の非破壊DB移行",
       "slug": "android-origin-checksum-db-e320ee04",
       "source_repo": "nemly-app"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Android計測の「待ち」を設計する：180秒・12時間・再実行境界を実運用から学ぶ",
+      "slug": "android-180-12-7721fe5e",
+      "source_repo": "nemly-app"
     }
   ]
 }
