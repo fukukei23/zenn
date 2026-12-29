@@ -108,5 +108,16 @@
   "attempts": 0,
   "last_notify_date": "2026-12-27",
   "created_at": "2026-12-27T06:03:01.655246+00:00"
+ },
+ "140": {
+  "message_id": "1587371326929375244",
+  "channel_id": "1480559453538484375",
+  "slug": "claude-code-79-skill-ead23f30",
+  "title": "【Claude Code】79個のSkillをローカル分離する：既定無効化で事故を防ぐ設定術",
+  "content_hash": "c8355f411298872e414576a98327cb53e8b2a97207c2f3878993b1d3b7ab50b7",
+  "status": "pending",
+  "attempts": 0,
+  "last_notify_date": "2026-12-29",
+  "created_at": "2026-12-29T07:26:56.651657+00:00"
  }
 }
