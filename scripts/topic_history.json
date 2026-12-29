@@ -731,6 +731,12 @@
       "title": "Android計測の「待ち」を設計する：180秒・12時間・再実行境界を実運用から学ぶ",
       "slug": "android-180-12-7721fe5e",
       "source_repo": "nemly-app"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "【Claude Code】79個のSkillをローカル分離する：既定無効化で事故を防ぐ設定術",
+      "slug": "claude-code-79-skill-ead23f30",
+      "source_repo": "claude-code-guide"
     }
   ]
 }
