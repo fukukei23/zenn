@@ -1,5 +1,5 @@
 ---
-title: 「記録した」だけで完了にしない：Claude Codeの判断ログをDoDで検証する
+title: "「記録した」だけで完了にしない：Claude Codeの判断ログをDoDで検証する"
 emoji: 📝
 type: tech
 topics:

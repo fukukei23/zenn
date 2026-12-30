@@ -82,4 +82,5 @@
 - [x] claude-code-6dfa6bb3 Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/df2fe1f95961c4ec67c1 private=False note=https://note.com/fukukei23/n/nf61ab0c4312e — Claude Codeを「並走契約」で安定化する：画面統合からタブ事故までの実録
 - [x] claude-code-mcp-tunnels-managed-agents-ss-e6d73fa1 Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/5838005d64b353709584 private=False note=https://note.com/fukukei23/n/n66d74cb5c8ef — Claude Code新機能を比較して選ぶ：MCP tunnels・managed agents・SSH
 - [x] rattle-sleepscore-proof-cross-verify Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/7124e24775db1873f9fb private=False — Anthropicの形式検証言語RattleをAIと実ビルドして、睡眠スコア計算を数学的に証明した話
-- [ ] formula-pad-cleanroom-reimplementation — 難読化された市販電卓アプリを「観察だけ」で複製した話 — 機械突合と756テストで育てた8週間
+- [x] formula-pad-cleanroom-reimplementation Qiita=[qiita-post] HTTP=200 url=https://qiita.com/fukukei23/items/6500486e10adde8c3c1f private=False note=https://note.com/fukukei23/n/n05df7f3457c6 — 難読化された市販電卓アプリを「観察だけ」で複製した話 — 機械突合と756テストで育てた8週間
+- [ ] claude-code-dod-bde5d650 — 「記録した」だけで完了にしない：Claude Codeの判断ログをDoDで検証する
