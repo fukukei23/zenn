@@ -108,5 +108,16 @@
   "attempts": 0,
   "last_notify_date": "2026-12-29",
   "created_at": "2026-12-29T07:26:56.651657+00:00"
+ },
+ "141": {
+  "message_id": "1587725305965973506",
+  "channel_id": "1480559453538484375",
+  "slug": "insert-100-android-ed79a1b6",
+  "title": "逐次INSERTを100行バッチ化：Android睡眠データ高速化の全記録",
+  "content_hash": "9b241cdb9a68270db786f917ed779f1e074ceed0dee63e6c9f89b5d3fc74e73d",
+  "status": "pending",
+  "attempts": 0,
+  "last_notify_date": "2026-12-30",
+  "created_at": "2026-12-30T06:53:31.749804+00:00"
  }
 }
