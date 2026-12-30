@@ -737,6 +737,12 @@
       "title": "【Claude Code】79個のSkillをローカル分離する：既定無効化で事故を防ぐ設定術",
       "slug": "claude-code-79-skill-ead23f30",
       "source_repo": "claude-code-guide"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "逐次INSERTを100行バッチ化：Android睡眠データ高速化の全記録",
+      "slug": "insert-100-android-ed79a1b6",
+      "source_repo": "nemly-app"
     }
   ]
 }
