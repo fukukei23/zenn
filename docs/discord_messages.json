@@ -108,5 +108,16 @@
   "attempts": 0,
   "last_notify_date": "2026-12-30",
   "created_at": "2026-12-30T06:53:31.749804+00:00"
+ },
+ "144": {
+  "message_id": "1588811248794075177",
+  "channel_id": "1480559453538484375",
+  "slug": "mlr-timeout-recovering-rejection-6e8830cc",
+  "title": "MLR指摘の採用後を状態機械で固める：timeout・recovering・rejection編",
+  "content_hash": "1ff4d1253a0e6b226ce608ce16087e1d9025c03526cca3801b9e2a37bce3f4e1",
+  "status": "pending",
+  "attempts": 0,
+  "last_notify_date": "2027-01-02",
+  "created_at": "2027-01-02T06:48:40.656273+00:00"
  }
 }
